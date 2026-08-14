@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.zip
+*.7z
+*.rar
+*.xlsx
+*.xlsm
+*.csv
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+desktop.ini
